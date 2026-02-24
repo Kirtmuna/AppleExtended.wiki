@@ -4,5 +4,5 @@
 ## AppleExtended-2.1.0
 - A/Dでのノッチ操作(cfgにて速度を変更可能)
 - UP/DOWNでのレバーサ操作("操作設定"にてキーを変更可能)
-- `/rtm [door,pan,speed] value` コマンド
+- `/rtm <door,pan,speed> <value>` コマンド
 - `/rtm dmf` コマンド(自分が乗っている編成を削除する)
