@@ -6,4 +6,4 @@
 - UP/DOWNでのレバーサ操作("操作設定"にてキーを変更可能)
 - `/rtm <door,pan,speed> <value>` コマンド
 - `/rtm dmf` コマンド(自分が乗っている編成を削除する)
-- mcDir/AppleLib/log/blockchange-xxx.log(ブロックを配置,破壊してプレイヤー名と共に座標,時間をログ出力する、MCTEにも対応)
+- mcDir/AppleLib/log/blockchange-xxx.log(ブロック配置,破壊をプレイヤー名,座標,時間をログ出力する、MCTEにも対応)
