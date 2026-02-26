@@ -1,4 +1,4 @@
-# 追加機能
+# 追加機能・各自バージョン修正部
 ## AppleExtended-2.0.0
 - fixRTMとの統合
 ## AppleExtended-2.1.0
@@ -8,3 +8,9 @@
 - `/rtm dmf` コマンド(自分が乗っている編成を削除する)
 - mcDir/AppleLib/log/blockchange-xxx.log(ブロック設置,破壊時、player,pos,timeをログ出力する、MCTE,cfgにも対応)
 - 一部ES6構文のサポート
+## AppleExtended-2.1.1
+- 台車がレールからズレるバグを修正
+## AppleExtended-2.1.2
+- テキストフィールドが表示されないバグを修正
+## AppleExtended-2.2.0
+- リプレイModとの互換ロジックを追加
