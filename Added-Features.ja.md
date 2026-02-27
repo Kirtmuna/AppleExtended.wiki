@@ -1,4 +1,4 @@
-# 追加機能・各自バージョン修正部
+# 追加機能・各バージョン修正部
 ## AppleExtended-2.0.0
 - fixRTMとの統合
 ## AppleExtended-2.1.0
