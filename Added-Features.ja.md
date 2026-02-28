@@ -18,5 +18,4 @@
 - Rail not found(その場で静止)
 - `/rtm flySpeed <value>`
 - cfg:ジョイント,ノッチ音のBool
-### ReplayCompat
-- 
+- ReplayModCompat:照明,信号モデルへの対応
