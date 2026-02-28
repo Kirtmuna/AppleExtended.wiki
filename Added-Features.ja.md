@@ -14,3 +14,7 @@
 - テキストフィールドが表示されないバグを修正
 ## AppleExtended-2.2.0
 - リプレイModとの互換ロジックを追加
+- PackReloader
+- Rail not found(その場で静止)
+- `/rtm flySpeed <value>`
+- cfg:ジョイント,ノッチ音のBool
