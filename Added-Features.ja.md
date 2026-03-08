@@ -18,3 +18,9 @@
 - Rail not found(その場で静止)
 - `/rtm flySpeed <value>`
 - cfg:ジョイント,ノッチ音のBool
+## AppleExtended-2.3.0
+- flyspeedコマンドをマルチプレイでも使えるように修正した(つもり)
+- 車両設定画面内、車内放送,方向幕,カスタムボタンの一覧リスト表示をマウスホイールでのスクロールに対応
+- 碍子モデルをShift+右クリックで変更できるように
+- 碍子,踏切,照明,信号機モデル等のオフセット画面にx,z軸の角度設定,スケールを追加([KaizPatch X](https://github.com/Kai-Z-JP/KaizPatchX)より参考にさせていただきました)
+- 台車の常時ロード
