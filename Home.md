@@ -22,3 +22,6 @@ MCTE:2.4.12-26
 
 ## 追加機能
 [こちら](https://github.com/ringo-1234/AppleExtended/wiki/Added-Features.ja)
+
+## 欲しい機能
+[こちら](https://docs.google.com/forms/d/e/1FAIpQLSeFNidHT-Swuttlod4AxtIlAtmYSwGTqL1IAUHq5N-w-2dK3Q/viewform?usp=dialog)
