@@ -36,3 +36,7 @@
 - 主に照明,碍子,ミニチュアモデルを所持した際にそれぞれのブロックがハイライトで表示される機能を追加
 ## AppleExtended-2.4.1
 - soundScript等でのサウンドの音量を制御できない問題を修正
+## AppleExtended-2.4.2
+- ARTPEによる編成の呼び出しを外部からできるよう変更
+- 車両の挙動を改善
+- [KaizPatchX](https://github.com/Kai-Z-JP/KaizPatchX) よりRAM効率化をポート(したつもりです)
