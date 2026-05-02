@@ -40,3 +40,8 @@
 - ARTPEによる編成の呼び出しを外部からできるよう変更
 - 車両の挙動を改善
 - [KaizPatchX](https://github.com/Kai-Z-JP/KaizPatchX) よりRAM効率化をポート(したつもりです)
+## AppleExtended-2.4.3
+- ARTPEでの車両選択画面で気動車も選択できるように変更
+- パックのロード処理を改善
+## AppleExtended-2.4.4
+- FPSの大幅な低下を修正
