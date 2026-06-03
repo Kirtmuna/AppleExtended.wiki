@@ -5,7 +5,7 @@
 - A/Dでのノッチ操作(cfgにて速度を変更可能)
 - UP/DOWNでのレバーサ操作("操作設定"にてキーを変更可能)
 - `/rtm <door,pan,speed> <value>` コマンド
-- `/rtm dmf` コマンド(自分が乗っている編成を削除する)
+- `/rtm drf` コマンド(自分が乗っている編成を削除する)
 - mcDir/AppleLib/log/blockchange-xxx.log(ブロック設置,破壊時、player,pos,timeをログ出力する、MCTE,cfgにも対応)
 - 一部ES6構文のサポート
 ## AppleExtended-2.1.1
