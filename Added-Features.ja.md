@@ -49,3 +49,14 @@
 - 編成データの管理を改善
 - 車両の描画が残るバグを修正
 - GroovyによるScriptに対応
+## AppleExtended-2.5.0
+- 主にMacOSにおいてMCTEのimportボタンのウィンドウが2回目以降開かなくなり固まるバグを修正
+- MCTEのブロック配置処理の速度を改善
+- 電車内で立ち乗りができる機能を追加
+- 車両の動作を修正（遅延バッファ方式で車両が動くようにした）
+## AppleExtended-2.5.1
+- W/S長押しでノッチ操作
+- BlockTrainModelのYawが変更できないバグを修正
+- BlockTrainModelをlangファイルに追加
+- ブロックハイライト機能にBlockTrainModel,ミニチュアを追加
+- customIconTextureをKaizPatchXからポート
