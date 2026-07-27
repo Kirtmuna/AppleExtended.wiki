@@ -58,5 +58,5 @@
 - W/S長押しでノッチ操作
 - BlockTrainModelのYawが変更できないバグを修正
 - BlockTrainModelをlangファイルに追加
-- ブロックハイライト機能にBlockTrainModel,ミニチュアを追加
+- ブロックハイライト機能にBlockTrainModelを追加
 - customIconTextureをKaizPatchXからポート
