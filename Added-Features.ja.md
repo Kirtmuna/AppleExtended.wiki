@@ -60,3 +60,14 @@
 - BlockTrainModelをlangファイルに追加
 - ブロックハイライト機能にBlockTrainModelを追加
 - customIconTextureをKaizPatchXからポート
+## AppleExtended-2.5.2
+- マーカーのLINE1をZ軸で使用した際に固まることがある問題を修正
+- サーバーサイドでクラッシュする問題を修正
+## AppleExtended-2.5.3
+- 車両が近くを通った際に視点追従が付与されてしまう問題を修正
+- 車両が描画範囲外から内に入った際に連続的にリスポーンが発生する問題を修正
+- 開発環境をForgeDevEnvに変更
+- 開発環境にfixrtmのソースを含めるように変更
+- 開発環境の依存関係をcurseMavenを使用するように変更
+- GitHubActionsにて自動ビルドされるように変更
+- KaizPatchXよりレールの端点自由化を移植
