@@ -71,3 +71,4 @@
 - 開発環境の依存関係をcurseMavenを使用するように変更
 - GitHubActionsにて自動ビルドされるように変更
 - KaizPatchXよりレールの端点自由化を移植
+- KaizPatchXよりレールの自動分割を移植
